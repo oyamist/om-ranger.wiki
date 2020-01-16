@@ -9,7 +9,7 @@ During selftest, Wireling availability is verified:
 * *LED dark* LED unavailable or non-responsive
 
 
-  |  StartState | Transition&rarr; |  EndState |
+  |  StartMode | Transition&rarr; |  EndMode |
   | ---- | ---- | ---- |
   | Off | Power | Selftest |  
   | Selftest | Point Up | Selftest |  
@@ -40,7 +40,7 @@ During Sweep mode, the wand
 will vibrate when anything approaches within the wand's calibrated length.
 The wand does not vibrate when objects are moving away.
 
-  |  StartState | Transition&rarr; |  EndState |
+  |  StartMode | Transition&rarr; |  EndMode |
   | ---- | ---- | ---- |
   | Sweep | Point Up | Selftest |  
   | Sweep | Move | Sweep |  
@@ -53,7 +53,7 @@ To save power, put the wand in Idle mode. To do so, you can:
 * place the wand on a horizontal surface and cover the tip
 * put the wand in your pocket
 
-  |  StartState | Transition&rarr; |  EndState |
+  |  StartMode | Transition&rarr; |  EndMode |
   | ---- | ---- | ---- |
   | Idle | Point Up | Selftest |  
   | Idle | Move | Sweep |  
