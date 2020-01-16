@@ -1,4 +1,4 @@
-The wand operates in different modes.
+When powered, the wand operates in different modes.
 
 ### Selftest Mode
 Selftest is triggered by power up or by pointing straight up.
