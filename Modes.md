@@ -1,12 +1,13 @@
+The wand operates in different modes.
 
-### Selftest
+### Selftest Mode
+Selftest is triggered by power up or by pointing straight up.
 During selftest, Wireling availability is verified:
 
 * *LED white* All OK
 * *LED red* TOF laser rangefinder unavailable or non-responsive
 * *LED dark* LED unavailable or non-responsive
 
-Selftest is triggered during power up or by pointing straight up.
 
   |  StartState | Transition&rarr; |  EndState |
   | ---- | ---- | ---- |
@@ -17,14 +18,15 @@ Selftest is triggered during power up or by pointing straight up.
   | Selftest | Range < Rmin | Idle |
   | Selftest | Horizontal and still | Idle |
  
-### Calibration
+### Calibration Mode
+Calibration mode can only be selected during Selftest.
 To calibrate the virtual length of the wand:
 
 1. point the wand straight up to initiate Selftest
 1. point the wand straight down to calibrate. The wand will buzz periodically as it takes measurements.
 1. continue pointing the wand straight down till the wand hums steadily to indicate that the new wand length has been set.
 
-  |  StartState | Transition&rarr; |  EndState |
+  | Start Mode | Transition&rarr; |  End Mode |
   | ---- | ---- | ---- |
   | Calibrate | Point Up | Selftest |  
   | Calibrate | Point Down | Calibrate |  
@@ -32,9 +34,9 @@ To calibrate the virtual length of the wand:
   | Calibrate | Range < Rmin | Idle |
   | Calibrate | Horizontal and still | Idle |
  
-### Sweep
-Move the wand periodically to switch to the Sweep state.
-During the sweep state, the wand 
+### Sweep Mode
+Move the wand periodically to switch to the Sweep mode.
+During Sweep mode, the wand 
 will vibrate when anything approaches within the wand's calibrated length.
 The wand does not vibrate when objects are moving away.
 
