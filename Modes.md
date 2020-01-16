@@ -48,10 +48,11 @@ The wand does not vibrate when objects are moving away.
   | Sweep | Horizontal and still | Idle |
  
 ### Idle
-To save power, put the wand in Idle mode. To do so, you can:
+To save power, you can:
 
 * place the wand on a horizontal surface and cover the tip
 * put the wand in your pocket
+* turn the wand off
 
   |  StartMode | Transition&rarr; |  EndMode |
   | ---- | ---- | ---- |
